@@ -1,1 +1,1 @@
-
+echo "Student added successfully"
